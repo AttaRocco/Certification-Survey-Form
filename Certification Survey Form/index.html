@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <h1 id="title">Certification Survey Form</h1>
+    <P id="description">This is a survey for my HTML certification exam in FreeCodeCamp.</P>
+    <form id="survey-form">
+      <label for="name" id="name-label">Insert your name:</label>
+      <input type="text" id="name" required placeholder="e. g, John Doe">
+      <label for="email" id="email-label">Insert your email:</label>
+      <input type="email" id="email" required placeholder="example@email.com">
+      <label for="number" id="number-label">Insert your Age (Optional):</label>
+      <input type="number" id="number" min="1" max="100" placeholder="0-100">
+      <br>
+      <label for="dropdown">Choose which one of this options fits you in the best way possible.</label>
+      <select id="dropdown">
+        <option value="Student">Student.</option>
+        <option value="Fulltime-worker">Full time Worker.</option>
+        <option value="retired">Retired.</option>
+      </select>
+      <fieldset>
+        <legend>Would you recommend FreeCodeCamp to any of your Friends?</legend>
+       <input type="radio" id="Radio-buttons1" name="choice" value="Absolutely">
+       <label for="Radio-buttons1">Absolutely</label>
+       <input type="radio" id="Radio-buttons2" name="choice" value="Probably">
+       <label for="Radio-buttons2">Probably</label>
+       <input type="radio" id="Radio-buttons3" name="choice" value="Never">
+       <label for="Radio-buttons3">Never</label>
+      </fieldset>
+      <fieldset>
+        <legend>Did you enjoy your Course at FreeCodeCamp?</legend>
+        <input type="checkbox" id="checkbox-option1" name="check" value="totally">
+        <label for="checkbox-option1">Totally.</label>
+        <input type="checkbox" id="checkbox-option2" name="check" value="totally">
+        <label for="checkbox-option2">Somehow.</label>
+        <input type="checkbox" id="checkbox-option3" name="check" value="totally">
+        <label for="checkbox-option3">No.</label>
+      </fieldset>
+      <textarea placeholder="Write here any aditional Comments"></textarea>
+      <button type="submit" id="submit">Submit Form.</button>
+    </form>
+
+  </body>
+</html>
